@@ -6,15 +6,15 @@
     "slug": "mv-angelbachtal",
     "status": "up",
     "uptime": "99.59%",
-    "uptimeDay": "96.93%",
-    "uptimeWeek": "99.56%",
-    "uptimeMonth": "99.90%",
+    "uptimeDay": "96.78%",
+    "uptimeWeek": "99.54%",
+    "uptimeMonth": "99.89%",
     "uptimeYear": "99.05%",
-    "time": 1585,
-    "timeDay": 2094,
-    "timeWeek": 2203,
-    "timeMonth": 1810,
-    "timeYear": 1661,
+    "time": 1588,
+    "timeDay": 2135,
+    "timeWeek": 2215,
+    "timeMonth": 1824,
+    "timeYear": 1663,
     "dailyMinutesDown": {
       "2026-03-03": 43,
       "2026-03-04": 17,
@@ -65,7 +65,7 @@
       "2026-10-21": 270,
       "2026-10-22": 34,
       "2026-12-17": 16,
-      "2026-12-18": 29
+      "2026-12-18": 31
     }
   },
   {
