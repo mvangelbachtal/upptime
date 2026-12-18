@@ -4,14 +4,14 @@
     "url": "https://www.mv-angelbachtal.de",
     "icon": "https://resources.mv-angelbachtal.de/logos/mva_logo.svg",
     "slug": "mv-angelbachtal",
-    "status": "up",
+    "status": "down",
     "uptime": "99.59%",
-    "uptimeDay": "96.95%",
-    "uptimeWeek": "99.41%",
-    "uptimeMonth": "99.86%",
-    "uptimeYear": "99.05%",
-    "time": 1599,
-    "timeDay": 1998,
+    "uptimeDay": "97.11%",
+    "uptimeWeek": "99.43%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "99.06%",
+    "time": 1600,
+    "timeDay": 2098,
     "timeWeek": 2264,
     "timeMonth": 1872,
     "timeYear": 1669,
@@ -64,7 +64,7 @@
       "2026-10-21": 270,
       "2026-10-22": 34,
       "2026-12-17": 16,
-      "2026-12-18": 44
+      "2026-12-18": 42
     }
   },
   {
