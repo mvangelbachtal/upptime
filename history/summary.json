@@ -74,17 +74,17 @@
     "url": "https://cloud.mv-angelbachtal.de",
     "icon": "https://icons.duckduckgo.com/ip3/cloud.mv-angelbachtal.de.ico",
     "slug": "nextcloud",
-    "status": "down",
+    "status": "up",
     "uptime": "99.72%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "99.16%",
-    "uptimeMonth": "98.98%",
+    "uptimeDay": "99.49%",
+    "uptimeWeek": "99.08%",
+    "uptimeMonth": "98.96%",
     "uptimeYear": "99.76%",
-    "time": 1136,
-    "timeDay": 1006,
-    "timeWeek": 1172,
-    "timeMonth": 1230,
-    "timeYear": 1221,
+    "time": 1138,
+    "timeDay": 1186,
+    "timeWeek": 1218,
+    "timeMonth": 1243,
+    "timeYear": 1222,
     "dailyMinutesDown": {
       "2025-12-22": 15,
       "2025-12-23": 42,
@@ -99,7 +99,7 @@
       "2026-11-09": 98,
       "2026-11-19": 361,
       "2026-12-17": 85,
-      "2026-12-18": 0
+      "2026-12-18": 7
     }
   },
   {
