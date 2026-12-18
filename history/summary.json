@@ -6,16 +6,17 @@
     "slug": "mv-angelbachtal",
     "status": "up",
     "uptime": "99.59%",
-    "uptimeDay": "96.93%",
-    "uptimeWeek": "99.56%",
+    "uptimeDay": "97.10%",
+    "uptimeWeek": "99.59%",
     "uptimeMonth": "99.90%",
     "uptimeYear": "99.05%",
     "time": 1582,
-    "timeDay": 1816,
+    "timeDay": 1889,
     "timeWeek": 2241,
     "timeMonth": 1812,
     "timeYear": 1660,
     "dailyMinutesDown": {
+      "2026-03-01": 26,
       "2026-03-03": 43,
       "2026-03-04": 17,
       "2026-03-06": 21,
@@ -65,7 +66,7 @@
       "2026-10-21": 270,
       "2026-10-22": 34,
       "2026-12-17": 16,
-      "2026-12-18": 28
+      "2026-12-18": 26
     }
   },
   {
@@ -73,13 +74,13 @@
     "url": "https://cloud.mv-angelbachtal.de",
     "icon": "https://icons.duckduckgo.com/ip3/cloud.mv-angelbachtal.de.ico",
     "slug": "nextcloud",
-    "status": "up",
+    "status": "down",
     "uptime": "99.72%",
-    "uptimeDay": "94.10%",
+    "uptimeDay": "94.09%",
     "uptimeWeek": "99.16%",
     "uptimeMonth": "98.98%",
     "uptimeYear": "99.76%",
-    "time": 1135,
+    "time": 1136,
     "timeDay": 1090,
     "timeWeek": 1247,
     "timeMonth": 1253,
@@ -97,7 +98,8 @@
       "2026-10-30": 369,
       "2026-11-09": 98,
       "2026-11-19": 361,
-      "2026-12-17": 85
+      "2026-12-17": 85,
+      "2026-12-18": 0
     }
   },
   {
