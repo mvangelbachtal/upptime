@@ -6,9 +6,9 @@
     "slug": "mv-angelbachtal",
     "status": "up",
     "uptime": "99.59%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "98.36%",
-    "uptimeMonth": "99.62%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "98.41%",
+    "uptimeMonth": "99.63%",
     "uptimeYear": "99.06%",
     "time": 1602,
     "timeDay": 1939,
@@ -16,6 +16,7 @@
     "timeMonth": 1909,
     "timeYear": 1696,
     "dailyMinutesDown": {
+      "2026-03-25": 21,
       "2026-03-28": 24,
       "2026-04-02": 25,
       "2026-04-05": 18,
@@ -60,8 +61,7 @@
       "2026-12-17": 16,
       "2026-12-18": 42,
       "2026-12-20": 67,
-      "2026-12-21": 35,
-      "2026-12-22": 5
+      "2026-12-21": 35
     }
   },
   {
@@ -144,9 +144,9 @@
     "url": "https://grafana.mv-angelbachtal.de/api/health",
     "icon": "https://raw.githubusercontent.com/grafana/grafana/refs/heads/main/public/img/grafana_icon.svg",
     "slug": "monitoring",
-    "status": "up",
+    "status": "down",
     "uptime": "99.60%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.48%",
@@ -171,7 +171,8 @@
       "2026-10-12": 17,
       "2026-10-18": 217,
       "2026-10-30": 354,
-      "2026-11-13": 46
+      "2026-11-13": 46,
+      "2026-12-22": 0
     }
   },
   {
