@@ -1,7 +1,7 @@
 url: https://grafana.mv-angelbachtal.de/api/health
 status: up
 code: 200
-responseTime: 565
-lastUpdated: 2026-12-25T23:11:51.764Z
+responseTime: 398
+lastUpdated: 2026-12-26T23:06:33.890Z
 startTime: 2024-08-29T23:49:30.789Z
 generator: Upptime <https://github.com/upptime/upptime>
