@@ -6,16 +6,17 @@
     "slug": "mv-angelbachtal",
     "status": "up",
     "uptime": "99.60%",
-    "uptimeDay": "98.58%",
-    "uptimeWeek": "98.41%",
+    "uptimeDay": "98.77%",
+    "uptimeWeek": "98.44%",
     "uptimeMonth": "99.27%",
     "uptimeYear": "99.06%",
     "time": 1670,
     "timeDay": 1592,
-    "timeWeek": 1723,
+    "timeWeek": 1730,
     "timeMonth": 1830,
     "timeYear": 1696,
     "dailyMinutesDown": {
+      "2026-05-06": 18,
       "2026-05-15": 21,
       "2026-05-16": 45,
       "2026-06-03": 241,
@@ -58,7 +59,7 @@
       "2026-12-24": 65,
       "2026-12-26": 21,
       "2026-12-27": 53,
-      "2026-12-28": 21
+      "2026-12-28": 18
     }
   },
   {
@@ -66,11 +67,11 @@
     "url": "https://cloud.mv-angelbachtal.de",
     "icon": "https://icons.duckduckgo.com/ip3/cloud.mv-angelbachtal.de.ico",
     "slug": "nextcloud",
-    "status": "up",
+    "status": "down",
     "uptime": "99.72%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.81%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
+    "uptimeMonth": "99.80%",
     "uptimeYear": "99.77%",
     "time": 1144,
     "timeDay": 1473,
@@ -88,7 +89,8 @@
       "2026-10-30": 369,
       "2026-11-09": 98,
       "2026-11-19": 361,
-      "2026-12-17": 85
+      "2026-12-17": 85,
+      "2026-12-28": 1
     }
   },
   {
@@ -96,21 +98,22 @@
     "url": "https://id.mv-angelbachtal.de/-/health/live/",
     "icon": "https://goauthentik.io/img/icon.png",
     "slug": "authentik-live",
-    "status": "up",
+    "status": "down",
     "uptime": "99.92%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.92%",
     "time": 562,
-    "timeDay": 515,
-    "timeWeek": 502,
-    "timeMonth": 608,
+    "timeDay": 502,
+    "timeWeek": 500,
+    "timeMonth": 605,
     "timeYear": 562,
     "dailyMinutesDown": {
       "2026-04-05": 16,
       "2026-09-28": 16,
-      "2026-10-30": 364
+      "2026-10-30": 364,
+      "2026-12-28": 1
     }
   },
   {
@@ -118,21 +121,22 @@
     "url": "https://id.mv-angelbachtal.de/-/health/ready/",
     "icon": "https://goauthentik.io/img/icon.png",
     "slug": "authentik-ready-db",
-    "status": "up",
+    "status": "down",
     "uptime": "99.91%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.91%",
     "time": 365,
-    "timeDay": 484,
-    "timeWeek": 449,
+    "timeDay": 477,
+    "timeWeek": 452,
     "timeMonth": 458,
     "timeYear": 365,
     "dailyMinutesDown": {
       "2026-04-05": 34,
       "2026-09-28": 16,
-      "2026-10-30": 359
+      "2026-10-30": 359,
+      "2026-12-28": 0
     }
   },
   {
