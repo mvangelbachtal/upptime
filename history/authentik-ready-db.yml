@@ -1,7 +1,7 @@
 url: https://id.mv-angelbachtal.de/-/health/ready/
-status: down
-code: 502
-responseTime: 470
-lastUpdated: 2026-12-28T20:43:49.003Z
+status: up
+code: 200
+responseTime: 349
+lastUpdated: 2026-12-28T20:50:01.791Z
 startTime: 2026-02-01T23:20:01.344Z
 generator: Upptime <https://github.com/upptime/upptime>
