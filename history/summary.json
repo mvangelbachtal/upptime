@@ -67,16 +67,16 @@
     "url": "https://cloud.mv-angelbachtal.de",
     "icon": "https://icons.duckduckgo.com/ip3/cloud.mv-angelbachtal.de.ico",
     "slug": "nextcloud",
-    "status": "down",
+    "status": "up",
     "uptime": "99.72%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.80%",
+    "uptimeDay": "99.54%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.79%",
     "uptimeYear": "99.77%",
-    "time": 1144,
-    "timeDay": 1473,
-    "timeWeek": 1361,
-    "timeMonth": 1264,
+    "time": 1145,
+    "timeDay": 1273,
+    "timeWeek": 1325,
+    "timeMonth": 1259,
     "timeYear": 1181,
     "dailyMinutesDown": {
       "2026-01-24": 104,
@@ -90,7 +90,7 @@
       "2026-11-09": 98,
       "2026-11-19": 361,
       "2026-12-17": 85,
-      "2026-12-28": 1
+      "2026-12-28": 7
     }
   },
   {
@@ -98,22 +98,22 @@
     "url": "https://id.mv-angelbachtal.de/-/health/live/",
     "icon": "https://goauthentik.io/img/icon.png",
     "slug": "authentik-live",
-    "status": "down",
+    "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.55%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.92%",
-    "time": 562,
-    "timeDay": 502,
-    "timeWeek": 500,
-    "timeMonth": 605,
-    "timeYear": 562,
+    "time": 561,
+    "timeDay": 469,
+    "timeWeek": 489,
+    "timeMonth": 598,
+    "timeYear": 561,
     "dailyMinutesDown": {
       "2026-04-05": 16,
       "2026-09-28": 16,
       "2026-10-30": 364,
-      "2026-12-28": 1
+      "2026-12-28": 6
     }
   },
   {
@@ -121,22 +121,22 @@
     "url": "https://id.mv-angelbachtal.de/-/health/ready/",
     "icon": "https://goauthentik.io/img/icon.png",
     "slug": "authentik-ready-db",
-    "status": "down",
+    "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.57%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.91%",
     "time": 365,
-    "timeDay": 477,
-    "timeWeek": 452,
-    "timeMonth": 458,
+    "timeDay": 434,
+    "timeWeek": 440,
+    "timeMonth": 455,
     "timeYear": 365,
     "dailyMinutesDown": {
       "2026-04-05": 34,
       "2026-09-28": 16,
       "2026-10-30": 359,
-      "2026-12-28": 0
+      "2026-12-28": 6
     }
   },
   {
